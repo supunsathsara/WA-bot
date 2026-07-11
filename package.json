@@ -8,9 +8,9 @@
     "@upstash/ratelimit": "^2.0.8",
     "@upstash/redis": "^1.37.0",
     "@upstash/workflow": "^1.1.1",
-    "axios": "^1.13.6",
+    "axios": "^1.18.1",
     "groq-sdk": "^1.1.1",
-    "hono": "^4.12.8",
+    "hono": "^4.12.29",
     "random-useragent": "^0.5.0"
   },
   "devDependencies": {
